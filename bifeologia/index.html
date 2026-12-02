@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bifeologia Steakhouse</title>
+<meta name="description" content="Conceito demonstrativo de website para Bifeologia Steakhouse. Preparado pela MARCHIEZ.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://bifeologia-conceito.vercel.app/">
+<meta property="og:title" content="Bifeologia Steakhouse"><meta property="og:description" content="Conceito demonstrativo de website preparado pela MARCHIEZ.">
+<meta property="og:image" content="https://bifeologia-conceito.vercel.app/og.jpg"><meta name="theme-color" content="#1C1210">
+<link rel="icon" href="favicon.png"><link rel="preload" href="i/hero.jpg" as="image">
+<link rel="stylesheet" href="core.css">
+<style>
+@font-face{font-family:F;src:url(fonts/anton-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:F;src:url(fonts/anton-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:M;src:url(fonts/manrope-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:M;src:url(fonts/manrope-latin-500-normal.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:M;src:url(fonts/manrope-latin-600-normal.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+:root{--bg:#F7F2EC;--fg:#1E1512;--mu:#64554F;--ac:#C2272D;--acfg:#FFFFFF;--ln:color-mix(in srgb,#1E1512 14%,transparent);--dk:#1C1210;--dkfg:#F7F2EC;--dkmu:#E3C6BC;--dkln:color-mix(in srgb,#F7F2EC 16%,transparent);--card:#FFFFFF;
+--t:F,Anton,Impact,sans-serif;--s:M,Manrope,system-ui,sans-serif;--tkbg:#fff;--stamp:#C2272D;color-scheme:light}
+h1,h2,h3{font-family:var(--t);font-weight:400;line-height:1.02;letter-spacing:-.01em;text-transform:none}h2{font-size:clamp(38px,5.4vw,74px)}h1 em,h2 em{font-style:italic;color:var(--ac)}
+.b1{background:var(--ac);color:var(--acfg)}.brand{text-decoration:none;font:400 22px/1 var(--t);letter-spacing:.02em;text-transform:none}.brand span{color:var(--ac)}
+header.hd:not(.sc){color:#fff}.pre .pz{font:italic 400 54px var(--t);color:var(--ac);text-align:center}
+/* hero */
+.hero{min-height:100svh;padding:0;position:relative;color:#fff;display:flex;align-items:flex-end;overflow:hidden;background:var(--dk)}
+.hero .bgi{position:absolute;inset:0}.hero .bgi img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);animation:kb 18s ease-out forwards}@keyframes kb{to{transform:scale(1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.08) 30%,rgba(0,0,0,.78) 100%)}@media(max-width:700px){.hero:after{background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,.55) 40%,rgba(0,0,0,.85))}}
+.hero .w{position:relative;z-index:2;width:100%;padding-bottom:40px;padding-top:120px}
+.hero h1{font-size:clamp(44px,6.4vw,104px);max-width:16ch;text-shadow:0 2px 30px rgba(0,0,0,.35)}.hero .lead{color:#EEE;max-width:48ch;margin-top:16px}
+.hero .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.hero .b2{color:#fff}
+.bk{margin-top:34px;display:grid;grid-template-columns:1.2fr 1fr .8fr .8fr auto;gap:0;background:rgba(255,255,255,.96);color:var(--fg);border-radius:16px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}.bk>*{min-width:0}
+.bk label{display:block;padding:12px 16px;border-right:1px solid var(--ln);font:600 10.5px var(--s);letter-spacing:.16em;text-transform:uppercase;color:var(--mu)}
+.bk select,.bk input{display:block;width:100%;border:0;background:transparent;font:500 15px var(--s);color:var(--fg);padding:4px 0 0;letter-spacing:0;text-transform:none}
+.bk select:focus,.bk input:focus{outline:none}.bk button{border:0;background:var(--ac);color:var(--acfg);font:600 14px var(--s);padding:0 24px;cursor:pointer}
+@media(max-width:900px){.bk{grid-template-columns:1fr 1fr}.bk label:nth-child(2n){border-right:0}.bk label{border-bottom:1px solid var(--ln)}.bk button{grid-column:1/-1;padding:16px}}
+.facts{display:flex;gap:34px;flex-wrap:wrap;margin-top:26px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#DDD}.facts b{display:block;font:400 26px var(--t);letter-spacing:0;text-transform:none;color:#fff}
+/* sobre */
+.ab .gd{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.ab .gd>*{min-width:0}.ab .ph{position:relative}.ab .ph img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+.ab .ph .sm{position:absolute;width:44%;right:-6%;bottom:-8%;aspect-ratio:1;border:8px solid var(--bg);border-radius:4px;object-fit:cover}
+.ab ul{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px}.ab li{padding:12px 14px;background:var(--card);border:1px solid var(--ln);border-radius:10px;font-size:14px}.ab li b{display:block;font:400 18px var(--t)}
+@media(max-width:860px){.ab .gd{grid-template-columns:1fr}.ab .ph .sm{right:4%}}
+/* experiências */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}.chips button{border:1px solid var(--ln);background:none;padding:10px 16px;border-radius:999px;font:600 13.5px var(--s);cursor:pointer;color:var(--fg)}.chips button.on{background:var(--fg);color:var(--bg);border-color:var(--fg)}.dk .chips button{color:var(--dkfg);border-color:var(--dkln)}.dk .chips button.on{background:var(--ac);color:var(--acfg);border-color:var(--ac)}
+.ex{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}.ex>*{min-width:0}
+.xc{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/5;background:var(--dk);color:#fff;transition:opacity .4s,transform .4s}.xc img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}.xc:hover img{transform:scale(1.06)}
+.xc.ni{background:linear-gradient(150deg,var(--dk),color-mix(in srgb,var(--dk) 70%,var(--ac)))}.xc.ni i{position:absolute;right:14px;top:-10px;font:italic 400 170px/1 var(--t);color:var(--ac);opacity:.28}.xc:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(0,0,0,.8))}.xc .tx{position:absolute;left:18px;right:18px;bottom:16px;z-index:2}.xc .tx small{font:600 10.5px var(--s);letter-spacing:.18em;text-transform:uppercase;color:var(--ac)}.xc h3{font-size:26px;margin:4px 0}.xc p{font-size:13.5px;color:#E6E6E6}
+.xc.off{display:none}
+@media(max-width:900px){.ex{grid-template-columns:1fr 1fr}}@media(max-width:520px){.ex{grid-template-columns:1fr}.xc{aspect-ratio:5/4}}
+/* planeador */
+.pl .gd{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:start}.pl .gd>*{min-width:0}
+.fm{background:var(--bg);color:var(--fg);padding:28px;border-radius:16px;box-shadow:0 40px 90px -40px rgba(0,0,0,.6)}.fm h3{font-size:28px}
+.fm label{display:block;font:600 11px var(--s);letter-spacing:.18em;text-transform:uppercase;color:var(--mu);margin:18px 0 8px}
+.fm input,.fm select{width:100%;border:0;border-bottom:1px solid var(--ln);background:transparent;padding:9px 0;font:400 16px var(--s);color:var(--fg)}.fm input:focus,.fm select:focus{outline:none;border-color:var(--ac)}
+.tp{display:grid;gap:8px}.tp button{display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;border:1px solid var(--ln);background:var(--card);border-radius:12px;padding:12px 14px;cursor:pointer;font:500 14px var(--s);color:var(--fg)}.tp button small{display:block;color:var(--mu);font-size:12.5px;margin-top:2px}.tp button b{white-space:nowrap;font-weight:600}.tp button.on{border-color:var(--ac);box-shadow:0 0 0 2px var(--ac) inset}
+.row2{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.row2>*{min-width:0}
+.stp{display:flex;align-items:center;border-bottom:1px solid var(--ln)}.stp button{width:34px;height:34px;border:0;background:none;font:600 20px var(--s);cursor:pointer;color:var(--ac)}.stp span{flex:1;text-align:center;font:600 16px var(--s)}
+.sum{margin-top:20px;padding:14px 16px;border-radius:12px;background:color-mix(in srgb,var(--ac) 12%,transparent);font-size:14px}.sum b{font:400 24px var(--t);display:block}
+.fm .go{margin-top:18px;width:100%;justify-content:center}
+.pl .side p{color:var(--dkmu)}.pl .side ol{list-style:none;padding:0;margin:24px 0 0;counter-reset:s}.pl .side li{counter-increment:s;display:grid;grid-template-columns:40px 1fr;gap:12px;padding:14px 0;border-top:1px solid var(--dkln);color:var(--dkmu);font-size:14.5px}.pl .side li:before{content:"0" counter(s);font:400 22px var(--t);color:var(--ac)}.pl .side li b{display:block;color:var(--dkfg)}
+@media(max-width:860px){.pl .gd{grid-template-columns:1fr}.row2{grid-template-columns:1fr 1fr 1fr;gap:8px}.fm{padding:20px}}
+/* galeria */
+.ga .strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 14px;margin-top:26px;scrollbar-width:thin}.ga .strip button{flex:0 0 auto;width:min(340px,78vw);aspect-ratio:4/5;border:0;padding:0;border-radius:12px;overflow:hidden;cursor:zoom-in;scroll-snap-align:start;background:var(--dk)}.ga .strip img{width:100%;height:100%;object-fit:cover}
+.lb{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;padding:20px}.lb.on{display:flex}.lb img{max-width:100%;max-height:86vh;border-radius:8px}.lb button{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:16px;background:#fff;border:0;border-radius:999px;width:42px;height:42px;font-size:20px;cursor:pointer}
+/* eventos / programa */
+.evs .gd{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}.evs .gd>*{min-width:0}.evs img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:14px}
+.prog{margin-top:22px;display:grid;gap:10px}.prog div{display:grid;grid-template-columns:minmax(86px,auto) 1fr;gap:14px;align-items:baseline;padding:14px 16px;border:1px solid var(--ln);border-radius:12px;background:var(--card)}.prog b{font:400 22px var(--t);color:var(--ac)}.prog span{font-size:14.5px}.prog span strong{display:block;font-weight:600}
+.cd{display:flex;gap:10px;margin-top:16px}.cd div{flex:1;text-align:center;padding:12px 6px;border-radius:12px;background:var(--dk);color:var(--dkfg)}.cd b{display:block;font:400 30px var(--t)}.cd small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dkmu)}
+@media(max-width:860px){.evs .gd{grid-template-columns:1fr}}
+/* chegar */
+.ch .gd{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:30px}.ch .gd>*{min-width:0}.ch dl{margin:0}.ch dt{font:600 11px var(--s);letter-spacing:.18em;text-transform:uppercase;color:var(--ac);margin-top:18px}.ch dd{margin:6px 0 0;font:400 22px/1.3 var(--t)}.ch dd small{display:block;font:400 13.5px var(--s);color:var(--mu);margin-top:4px}
+.ch .mapc{border-radius:16px;overflow:hidden;position:relative;min-height:300px;background:var(--dk);color:#fff;display:flex;align-items:flex-end}.ch .mapc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}.ch .mapc div{position:relative;padding:22px}
+@media(max-width:860px){.ch .gd{grid-template-columns:1fr}}
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,30px);background:var(--fg);color:var(--bg);padding:12px 20px;border-radius:999px;font-weight:600;font-size:14px;opacity:0;transition:all .35s;z-index:80;pointer-events:none}.toast.on{opacity:1;transform:translate(-50%,0)}
+.note{font-size:13px;color:var(--mu);margin-top:14px}.dk .note{color:var(--dkmu)}
+</style>
+</head>
+<body>
+<div class="pre" id="pre" aria-hidden="true"><div><div class="pz">Bifeologia Steakhouse</div><div class="bar"><i id="preb"></i></div></div></div>
+<div class="cur" id="cur"></div>
+<div class="demo" id="demo">Conceito demonstrativo preparado pela MARCHIEZ · fotografias e textos do Instagram @bifeologia · pontos <span class="tbc" title="A confirmar">sublinhados</span> a confirmar</div>
+<header class="hd" id="hd"><div class="w">
+<a class="brand" href="#top" id="brand"></a>
+<nav class="mn" id="nav"></nav>
+<a class="btn b1 hbtn" href="#planear" id="hbtn">Reservar</a>
+<button class="bg" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+</div></header>
+<div class="mm" id="mm"></div>
+<main id="top">
+<section class="hero"><div class="bgi"><img src="i/hero.jpg" alt="" id="heroimg"></div>
+<div class="w">
+<p class="ey fade" style="color:#fff" id="kick"></p>
+<h1 id="h1"></h1>
+<p class="lead fade" id="lead"></p>
+<form class="bk fade" id="bk" novalidate>
+<label>O que procura<select id="bkT"></select></label>
+<label>Data<input type="date" id="bkD"></label>
+<label>Adultos<select id="bkA"></select></label>
+<label>Crianças<select id="bkC"></select></label>
+<button type="submit">Ver disponibilidade</button>
+</form>
+<div class="facts fade" id="facts"></div>
+</div></section>
+
+<section class="ab" id="sobre"><div class="w gd">
+<div class="ph rv"><img id="abImg" alt="" loading="lazy"><img class="sm" id="abImg2" alt="" loading="lazy"></div>
+<div><p class="ey" id="abEy"></p><h2 class="split" id="abH"></h2><p class="lead rv" style="margin-top:16px" id="abT"></p><ul class="rv" id="abL"></ul></div>
+</div></section>
+
+<section class="xp dk" id="experiencias"><div class="w">
+<p class="ey" style="color:var(--ac)" id="xpEy">Experiências</p><h2 class="split" id="xpH"></h2>
+<div class="chips" id="xpC"></div>
+<div class="ex" id="xpG"></div>
+<p class="note" id="xpN"></p>
+</div></section>
+
+<section class="pl dk" id="planear" style="background:color-mix(in srgb,var(--dk) 88%,#000)"><div class="w gd">
+<div class="side"><p class="ey" style="color:var(--ac)" id="plEy">Planear a visita</p><h2 class="split" id="plH"></h2>
+<p class="lead rv" style="margin-top:14px" id="plT"></p>
+<ol class="rv" id="steps"><li><span><b>Escolha o que quer</b>Estadia, dia de lazer ou um pacote.</span></li><li><span><b>Diga quando e quantos</b>A data e o número de pessoas.</span></li><li><span><b>Receba a confirmação</b>O pedido chega escrito ao WhatsApp da casa.</span></li></ol></div>
+<form class="fm rv" id="fm" novalidate>
+<h3>O meu pedido</h3>
+<label>Tipo</label><div class="tp" id="tp"></div>
+<div class="row2"><div><label for="fD">Data</label><input type="date" id="fD"></div><div id="nWrap"><label>Noites</label><div class="stp" data-k="n"><button type="button" data-d="-1">−</button><span id="vN">1</span><button type="button" data-d="1">+</button></div></div><div id="pWrap"><label id="pLab">Pessoas</label><div class="stp" data-k="p"><button type="button" data-d="-1">−</button><span id="vP">2</span><button type="button" data-d="1">+</button></div></div></div>
+<label for="fN">Nome</label><input id="fN" autocomplete="given-name" placeholder="Como o devemos tratar">
+<div class="sum" id="sum"></div>
+<button class="btn b1 go" type="submit" id="goBtn">Enviar pedido no WhatsApp</button>
+<p class="note" id="waN"></p>
+</form>
+</div></section>
+
+<section class="ga" id="galeria"><div class="w">
+<p class="ey">Galeria</p><h2 class="split" id="gaH"></h2>
+<div class="strip" id="ga"></div>
+</div></section>
+
+<section class="evs" id="eventos"><div class="w gd">
+<div><p class="ey" id="evEy"></p><h2 class="split" id="evH"></h2><p class="lead rv" style="margin-top:14px" id="evT"></p>
+<div class="cd rv" id="cd" hidden></div>
+<div class="prog rv" id="prog"></div>
+<div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap" class="rv"><button class="btn b1" type="button" id="evGo"></button></div>
+<p class="note" id="evN"></p></div>
+<img class="rv" id="evImg" alt="" loading="lazy">
+</div></section>
+
+<section class="ch" id="chegar"><div class="w">
+<p class="ey" id="chEy">Como chegar</p><h2 class="split" id="chH"></h2>
+<div class="gd"><dl class="rv" id="chL"></dl>
+<a class="mapc rv" id="mapA" target="_blank" rel="noopener"><img id="mapImg" alt="" loading="lazy"><div><p class="ey" style="color:#fff">Abrir no mapa ↗</p><p style="font:400 26px var(--t)" id="mapT"></p></div></a></div>
+</div></section>
+
+<section class="faq"><div class="w"><p class="ey" id="faqEy">Antes de vir</p><h2 class="split" style="margin-bottom:26px">Perguntas <em>frequentes.</em></h2><div id="faq"></div></div></section>
+</main>
+<footer class="ft"><div class="w"><div class="big2" aria-hidden="true">Bifeologia Steakhouse</div><div class="row"><span id="ftL"></span><span>Conceito demonstrativo · Website por MARCHIEZ · +244 950 362 839 · apoiomarchiez@gmail.com</span></div><p style="margin-top:12px" id="ftN"></p></div></footer>
+<div class="mbar" id="mbar"><a class="btn b2" href="#experiencias" id="mb1">Experiências</a><a class="btn b1" href="#planear" id="mb2">Reservar</a></div>
+<div class="lb" id="lb"><button type="button" aria-label="Fechar">✕</button><img alt=""></div>
+<div class="toast" id="toast"></div>
+<script src="lenis.min.js"></script>
+<script>
+const P={"L": {"xp": "Menu", "res": "Reservar mesa", "head": "gostava de reservar uma mesa", "ask": "Têm mesa para este dia?", "casa": "o restaurante", "plEy": "Reservas", "chEy": "Onde estamos", "faqEy": "Antes de vir"}, "steps": [["Escolha a casa", "A unidade e o tipo de reserva."], ["Indique o dia", "A data e quantas pessoas vêm."], ["Receba a confirmação", "O pedido chega escrito ao WhatsApp e a equipa confirma a mesa."]], "nobk": true, "nopeople": false, "ftX": "Fotografias publicadas no Instagram pelo próprio negócio; os direitos das imagens são de quem as criou.", "pl": {"h": "Reserve <em>a sua mesa.</em>", "t": "Escolha o dia e quantos são. Bifeologia Steakhouse recebe o pedido já escrito no WhatsApp.", "note": "A reserva fica confirmada quando a equipa responder."}, "ev": null, "heroAlt": "Tábua de carnes da Bifeologia", "name": "Bifeologia Steakhouse", "brand": "Bife<span>ologia</span>", "wa": "244930881313", "waLabel": "da Bifeologia (930 881 313)", "kicker": "Steakhouse · Av. Murtala Mohammed · Ilha de Luanda", "h1": ["Onde a gastronomia", "e a ciência se unem."], "lead": "Steakhouse na Ilha de Luanda: carne na brasa, hambúrgueres às quintas, karaoke e dinner & dance com música ao vivo. Há três anos à mesa.", "facts": [["3 anos", "celebrados a 10/11"], ["10 mil", "seguidores no Instagram"], ["Todos os dias", "a partir das 12h"]], "about": {"img": "fachada", "img2": "panela", "ey": "A casa", "h": "Três anos de <em>histórias à mesa.</em>", "t": "A Bifeologia é uma steakhouse na Avenida Murtala Mohammed, na Ilha de Luanda. A carne vai à grelha e continua a cozinhar depois de sair, como a casa gosta de explicar. Além do restaurante, a semana tem programa: Burger Rules às quintas, karaoke e noites de Dinner & Dance com bandas ao vivo.", "list": [["Steakhouse", "Carne na brasa"], ["Burger Rules", "Às quintas"], ["Karaoke", "Com a Castelo Karaoke"], ["Dinner & Dance", "Música ao vivo"]]}, "xp": {"h": "Da <em>grelha.</em>", "items": [{"img": "hero", "t": "Tábua de carnes", "c": "Para partilhar", "d": "A casa em versão de mesa cheia."}, {"img": "bife", "t": "Bife na grelha", "c": "Grelha", "d": "Sabia que um bife continua a cozinhar depois de sair da grelha?"}, {"img": "panela", "t": "Panela da casa", "c": "Principais", "d": "Para quem tem apetite."}, {"img": "logo", "t": "Burger Rules", "c": "Quintas-feiras", "d": "Hambúrgueres, happy hour das 16h às 18h e DJ."}, {"img": "mesa", "t": "Karaoke", "c": "Noites", "d": "O palco é seu."}, {"img": "frente", "t": "Dinner & Dance", "c": "Música ao vivo", "d": "Bandas ao vivo ao jantar."}], "note": "Preços: {tbc}. Programação tirada das publicações de Novembro de 2026."}, "tipos": [{"id": "mesa", "n": "Mesa", "d": "Almoço ou jantar", "nights": false, "max": 10}, {"id": "dd", "n": "Dinner & Dance", "d": "Noite com banda", "nights": false, "max": 10}, {"id": "grupo", "n": "Grupo ou aniversário", "d": "Mais de 10 pessoas", "nights": false, "max": 40}], "ga": {"h": "Na <em>Bifeologia.</em>", "items": ["fachada", "frente", "bife", "panela"]}, "ch": {"h": "Na <em>Ilha.</em>", "q": "Avenida Murtala Mohammed 58 Ilha de Luanda", "img": "frente", "mt": "Av. Murtala Mohammed, n.º 58 · Ilha de Luanda", "list": [["Morada", "Av. Murtala Mohammed, n.º 58, Ilha de Luanda", ""], ["Reservas", "930 881 313", ""], ["Horário", "Seg. a dom., 12h–23h; qua., sex. e sáb. até 00h", "Publicado no Instagram"]]}, "faq": [["Qual o horário?", "Segunda a domingo, das 12h às 23h; quarta, sexta e sábado até à meia-noite."], ["O que é o Burger Rules?", "Noite de hambúrgueres às quintas, com happy hour das 16h às 18h."], ["Fazem eventos privados?", "Combine pelo WhatsApp."], ["Quanto custa?", "Preços {tbc}."]], "ftL": "Bifeologia Steakhouse · Av. Murtala Mohammed 58, Ilha de Luanda · 930 881 313"};
+const tb=s=>String(s).replace(/\{tbc\}/g,'<span class="tbc" title="A confirmar">a confirmar</span>');
+const kz=n=>n.toLocaleString('pt-PT').replace(/ | /g,'.')+' Kz';
+window.MZ={name:P.name,
+init(){const $=MZ.$,$$=MZ.$$;
+const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1700)};
+const wa=t=>{if(P.wa)window.open('https://wa.me/'+P.wa+'?text='+encodeURIComponent(t),'_blank','noopener');else{try{navigator.clipboard.writeText(t)}catch(e){}toast(P.walink?'Mensagem copiada: cole-a no WhatsApp':'Mensagem copiada: cole-a no Instagram');window.open(P.walink||'https://ig.me/m/'+P.igh,'_blank','noopener')}};
+$('#brand').innerHTML=P.brand;const L=Object.assign({xp:'Experiências',res:'Reservar',head:'gostava de reservar',ask:'Têm disponibilidade?',casa:'a casa'},P.L||{});$('#hbtn').textContent=L.res;$('#xpEy').textContent=L.xp;$('#mb1').textContent=L.xp;$('#mb2').textContent=L.res;if(P.steps)$('#steps').innerHTML=P.steps.map(x=>`<li><span><b>${x[0]}</b>${x[1]}</span></li>`).join('');if(P.nobk)$('#bk').style.display='none';if(P.nopeople)$('#pWrap').style.display='none';if(L.plEy)$('#plEy').textContent=L.plEy;if(!P.wa&&!P.walink)$('#goBtn').textContent='Copiar pedido e abrir o Instagram';if(L.chEy)$('#chEy').textContent=L.chEy;if(L.faqEy)$('#faqEy').textContent=L.faqEy;
+const NAV=[['#experiencias',L.xp],['#planear',L.res],['#galeria','Galeria'],P.ev?['#eventos',P.ev.nav]:null,['#chegar','Contactos']].filter(Boolean);
+$('#nav').innerHTML=NAV.slice(0,4).map(n=>`<a href="${n[0]}">${n[1]}</a>`).join('');$('#mm').innerHTML=NAV.map(n=>`<a href="${n[0]}">${n[1]}</a>`).join('');
+$('#heroimg').alt=P.heroAlt;$('#kick').textContent=P.kicker;$('#h1').innerHTML=`<span class="ln"><span>${P.h1[0]}</span></span> <span class="ln"><span><em>${P.h1[1]}</em></span></span>`;$('#lead').innerHTML=tb(P.lead);
+$('#facts').innerHTML=P.facts.map(f=>`<div><b>${f[0]}</b>${f[1]}</div>`).join('');
+/* sobre */
+$('#abImg').src='i/'+P.about.img+'.jpg';$('#abImg2').src='i/'+P.about.img2+'.jpg';$('#abEy').textContent=P.about.ey;$('#abH').innerHTML=P.about.h;$('#abT').innerHTML=tb(P.about.t);$('#abL').innerHTML=P.about.list.map(l=>`<li><b>${l[0]}</b>${tb(l[1])}</li>`).join('');
+/* experiências */
+$('#xpH').innerHTML=P.xp.h;const cats=['Tudo',...new Set(P.xp.items.map(x=>x.c))];$('#xpC').innerHTML=cats.map((c,i)=>`<button type="button" class="${i?'':'on'}">${c}</button>`).join('');
+$('#xpG').innerHTML=P.xp.items.map(x=>`<article class="xc${x.img?'':' ni'}" data-g="_${x.c}">${x.img?`<img src="i/${x.img}.jpg" alt="${x.t}" loading="lazy">`:`<i>${x.t[0]}</i>`}<div class="tx"><small>${x.c}</small><h3>${x.t}</h3><p>${tb(x.d)}</p></div></article>`).join('');
+$('#xpC').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$('#xpC button').forEach(x=>x.classList.toggle('on',x===b));const c=b.textContent;$$('.xc').forEach(x=>x.classList.toggle('off',c!=='Tudo'&&x.dataset.g!=='_'+c))});
+$('#xpN').innerHTML=tb(P.xp.note||'');
+/* planeador */
+$('#plH').innerHTML=P.pl.h;$('#plT').innerHTML=tb(P.pl.t);$('#waN').innerHTML=(P.wa||P.walink?'Abre o WhatsApp ':'Copia o pedido e abre a mensagem directa no Instagram ')+P.waLabel+(P.wa?' com o pedido escrito. ':'. ')+tb(P.pl.note||'');
+let tipo=P.tipos[0].id,N=1,PP=2;const tom=new Date(Date.now()+864e5).toISOString().slice(0,10);$('#fD').value=tom;$('#fD').min=new Date().toISOString().slice(0,10);$('#bkD').value=tom;
+$('#tp').innerHTML=P.tipos.map((t,i)=>`<button type="button" class="${i?'':'on'}" data-id="${t.id}"><span>${t.n}<small>${t.d}</small></span><b>${t.price?kz(t.price)+(t.u?' / '+t.u:''):'<span class="tbc">a confirmar</span>'}</b></button>`).join('');
+$('#bkT').innerHTML=P.tipos.map(t=>`<option value="${t.id}">${t.n}</option>`).join('');$('#bkA').innerHTML=[1,2,3,4,5,6,8,10,15,20].map(n=>`<option ${n==2?'selected':''}>${n}</option>`).join('');$('#bkC').innerHTML=[0,1,2,3,4,5,6].map(n=>`<option>${n}</option>`).join('');
+const T=()=>P.tipos.find(t=>t.id===tipo);
+const sum=()=>{const t=T();$('#nWrap').style.visibility=t.nights?'visible':'hidden';$('#vN').textContent=N;$('#vP').textContent=PP;
+let s=`<b>${t.n}</b>${t.nights?N+(N>1?' noites':' noite')+(P.nopeople?'':' · '):''}${P.nopeople?'':PP+' '+(PP>1?'pessoas':'pessoa')}`;
+if(t.price){const q=t.per==='pessoa'?PP:1;const tot=t.price*q*(t.nights?N:1);s+=`<br>Estimativa: <strong>${kz(tot)}</strong> <span style="opacity:.7">(preço publicado no Instagram${t.when?' em '+t.when:''}; ${L.casa} confirma)</span>`}else s+='<br>Preço: <span class="tbc">a confirmar</span> por '+L.casa.replace(/^a /,'a ');$('#sum').innerHTML=s};
+const pick=id=>{tipo=id;$$('#tp button').forEach(b=>b.classList.toggle('on',b.dataset.id===id));sum()};
+$('#tp').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(b.dataset.id)});
+$$('.stp').forEach(s=>s.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=+b.dataset.d;if(s.dataset.k==='n')N=Math.max(1,Math.min(14,N+d));else PP=Math.max(1,Math.min(T().max||40,PP+d));sum()}));
+const fdate=v=>{try{return new Date(v+'T12:00').toLocaleDateString('pt-PT',{weekday:'long',day:'numeric',month:'long'})}catch(e){return v}};
+$('#fm').addEventListener('submit',e=>{e.preventDefault();const t=T();const nm=$('#fN').value.trim();wa(`Olá! Vi o vosso website e ${L.head}.\n${t.n}\nData: ${fdate($('#fD').value)}${t.nights?'\nNoites: '+N:''}${P.nopeople?'':'\nPessoas: '+PP}${nm?'\nNome: '+nm:''}\n${L.ask}`)});
+$('#bk').addEventListener('submit',e=>{e.preventDefault();pick($('#bkT').value);$('#fD').value=$('#bkD').value;PP=+$('#bkA').value+ +$('#bkC').value;sum();document.getElementById('planear').scrollIntoView({behavior:'smooth'});toast('Confirme os detalhes e envie')});
+sum();
+/* galeria */
+if(!P.ga||P.ga.items.length<3){$('#galeria').remove();document.querySelectorAll('a[href="#galeria"]').forEach(a=>a.remove())}else{$('#gaH').innerHTML=P.ga.h;$('#ga').innerHTML=P.ga.items.map(g=>`<button type="button" data-s="i/${g}.jpg"><img src="i/${g}.jpg" alt="" loading="lazy"></button>`).join('');
+$('#ga').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('#lb img').src=b.dataset.s;$('#lb').classList.add('on')});}$('#lb').addEventListener('click',()=>$('#lb').classList.remove('on'));
+/* eventos */
+if(P.ev){$('#evEy').textContent=P.ev.ey;$('#evH').innerHTML=P.ev.h;$('#evT').innerHTML=tb(P.ev.t);$('#evImg').src='i/'+P.ev.img+'.jpg';$('#evGo').textContent=P.ev.cta;$('#evN').innerHTML=tb(P.ev.note||'');
+$('#prog').innerHTML=(P.ev.items||[]).map(i=>`<div><b>${i[0]}</b><span><strong>${i[1]}</strong>${tb(i[2])}</span></div>`).join('');
+$('#evGo').onclick=()=>wa(P.ev.msg);
+if(P.ev.countdown){const tg=new Date(P.ev.countdown).getTime();const cd=$('#cd');const tick=()=>{let d=Math.max(0,tg-Date.now());const D=Math.floor(d/864e5),H=Math.floor(d/36e5)%24,M=Math.floor(d/6e4)%60;cd.innerHTML=[[D,'dias'],[H,'horas'],[M,'min']].map(x=>`<div><b>${x[0]}</b><small>${x[1]}</small></div>`).join('')};if(tg>Date.now()){cd.hidden=false;tick();setInterval(tick,30000)}}}
+else document.getElementById('eventos').remove();
+/* chegar */
+$('#chH').innerHTML=P.ch.h;$('#chL').innerHTML=P.ch.list.map(l=>`<dt>${l[0]}</dt><dd>${tb(l[1])}<small>${tb(l[2]||'')}</small></dd>`).join('');$('#mapA').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(P.ch.q);$('#mapImg').src='i/'+P.ch.img+'.jpg';$('#mapT').textContent=P.ch.mt;
+$('#faq').innerHTML=P.faq.map(f=>`<details><summary>${f[0]}</summary><p>${tb(f[1])}</p></details>`).join('');
+$('#ftL').textContent=P.ftL;$('#ftN').textContent=`Fotografias e textos publicados por ${P.name} no Instagram, usados só nesta demonstração.`+(P.ftX?' '+P.ftX:'');
+}};
+</script>
+<script src="core.js"></script>
+</body>
+</html>
