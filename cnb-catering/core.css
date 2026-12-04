@@ -72,3 +72,4 @@ footer.ft .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16p
 .cur.big{width:46px;height:46px;margin:-23px 0 0 -23px;opacity:.35}
 @media(hover:none),(max-width:900px){.cur{display:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.fade{opacity:1;transform:none}.ln>span,.split .wd>span{transform:none}}
+
