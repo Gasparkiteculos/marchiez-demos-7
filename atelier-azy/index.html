@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Atelier &amp; Boutique Azy · Costura sob medida</title>
+<meta name="description" content="Atelier & Boutique Azy: roupa feita sob medida, consertos e venda de roupa. Peça o seu orçamento pelo WhatsApp 926 718 825.">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:G;src:url(fonts/gilda-display-latin-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:M;src:url(fonts/manrope-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:M;src:url(fonts/manrope-latin-500-normal.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:M;src:url(fonts/manrope-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
+:root{--bg:#FBF6EF;--ink:#2B1A10;--mu:#7A6555;--gold:#B8863B;--gold2:#9A6C28;--dk:#2A1810;--dk2:#3A2418;--line:#EADBC8;--card:#fff;--g:max(18px,env(safe-area-inset-left,0px))}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 M,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:G,Georgia,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+em{font-style:italic;color:var(--gold)}
+.w{max-width:1120px;margin:0 auto;padding-left:var(--g);padding-right:max(18px,env(safe-area-inset-right,0px))}
+.ey{font:600 12px/1 M,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:#fff;text-decoration:none;font:600 15.5px/1 M,sans-serif;padding:17px 24px;border-radius:999px;transition:background .2s,transform .2s}
+.btn:hover{background:var(--gold2);transform:translateY(-1px)}
+.btn.gh{background:transparent;color:#F3E6D4;box-shadow:inset 0 0 0 1.5px rgba(243,230,212,.4)}
+.btn svg{width:19px;height:19px}
+.demo{background:#000;color:#bbb;font-size:12.5px;text-align:center;padding:10px var(--g)}
+header{position:sticky;top:0;z-index:20;background:rgba(251,246,239,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:66px}
+.wm{text-decoration:none;line-height:1}.wm b{display:block;font:400 25px/1 G,serif}.wm small{font:600 10.5px/1 M;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+nav{display:flex;gap:26px;font-weight:500;font-size:15px}nav a{text-decoration:none;color:var(--mu)}
+.hb{font-size:14px;padding:11px 16px}
+@media(max-width:820px){nav{display:none}}
+.hero{background:radial-gradient(120% 90% at 80% 20%,#4A2E1C 0%,var(--dk) 60%);color:#F3E6D4;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;padding-block:72px 84px}
+.hero h1{font-size:clamp(46px,8vw,92px)}
+.hero p.l{font-size:18.5px;color:#D4C2AC;max-width:34ch;margin:22px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.frame{position:relative;justify-self:center;width:min(380px,100%);aspect-ratio:1;border-radius:50% 50% 24px 24px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35);outline:1px solid rgba(184,134,59,.5);outline-offset:10px}
+.frame img{width:100%;height:100%;object-fit:cover;display:block}
+.tape{position:absolute;left:-20px;right:-20px;bottom:28px;transform:rotate(-4deg);background:var(--gold);color:#fff;font:600 12px/1 M;letter-spacing:.25em;text-transform:uppercase;text-align:center;padding:10px 0;white-space:nowrap;overflow:hidden}
+@media(max-width:820px){.hero .w{grid-template-columns:1fr;padding-block:44px 56px;gap:40px}.frame{width:min(300px,82%)}}
+section{padding-block:84px}
+.hd{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:38px;flex-wrap:wrap}
+.hd h2{font-size:clamp(36px,5.6vw,60px);margin-top:12px}.hd p{max-width:42ch;color:var(--mu);margin:0}
+.sv{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sv div{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px 26px;position:relative;overflow:hidden}
+.sv b{font:400 56px/1 G,serif;color:var(--line);position:absolute;right:20px;top:14px}
+.sv svg{width:36px;height:36px;color:var(--gold)}
+.sv h3{font-size:28px;margin:22px 0 8px}.sv p{margin:0;color:var(--mu)}
+@media(max-width:820px){.sv{grid-template-columns:1fr}}
+.dark{background:var(--dk);color:#F3E6D4}.dark .hd p{color:#B9A58E}
+.pc{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(243,230,212,.14);border-radius:22px;overflow:hidden;counter-reset:s}
+.pc div{background:var(--dk2);padding:28px 22px;counter-increment:s}
+.pc div:before{content:"0" counter(s);font:400 40px/1 G,serif;color:var(--gold)}
+.pc h3{font-size:24px;margin:16px 0 6px}.pc p{margin:0;color:#B9A58E;font-size:15px}
+@media(max-width:820px){.pc{grid-template-columns:1fr 1fr}.pc div{padding:22px 16px}.pc h3{font-size:20px}}
+.fm{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:start}
+.box{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px}
+.f{margin-bottom:18px}.f>span{display:block;font-weight:600;font-size:14px;margin-bottom:9px}
+.ch{display:flex;flex-wrap:wrap;gap:8px}
+.ch button{font:500 14.5px M,sans-serif;padding:10px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.ch button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+input{width:100%;font:400 16px M,sans-serif;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+.pv{background:#E7F7EE;border-radius:16px;padding:16px 18px;font-size:15px;white-space:pre-wrap;color:#173B28;margin:6px 0 18px;border:1px solid #CBEBD8}
+.pv:before{content:"A sua mensagem";display:block;font:600 11.5px M;letter-spacing:.14em;text-transform:uppercase;color:#2E7D4F;margin-bottom:8px}
+.sd h2{font-size:clamp(36px,5vw,56px);margin:12px 0 16px}.sd p{color:var(--mu)}
+.sd ul{list-style:none;padding:0;margin:24px 0 0}.sd li{display:flex;gap:12px;padding:14px 0;border-top:1px solid var(--line);font-weight:500}
+.sd li b{min-width:92px;color:var(--mu);font-weight:500}
+@media(max-width:820px){.fm{grid-template-columns:1fr}.box{padding:22px 18px}}
+.so{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.so span{border:1px solid var(--line);border-radius:999px;padding:9px 15px;font-size:14px;font-weight:500}
+details{border-top:1px solid var(--line);padding:20px 0}details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font:600 18.5px M,sans-serif;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary:after{content:"+";color:var(--gold);font:400 26px/1 G}details[open] summary:after{content:"–"}
+details p{color:var(--mu);margin:12px 0 0;max-width:62ch}
+.tbc{background:#FFF3C4;padding:1px 6px;border-radius:5px;font-size:.92em;color:#6B5200}
+footer{background:var(--dk);color:#B9A58E;padding-block:56px 40px;font-size:14.5px}
+footer .big{font:400 clamp(54px,11vw,140px)/.95 G,serif;color:#F3E6D4}footer .big em{color:var(--gold)}
+footer .row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:30px;padding-top:22px;border-top:1px solid rgba(243,230,212,.14)}
+.fab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:30;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.fab svg{width:30px;height:30px;color:#fff}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.06c-.24.68-1.42 1.3-1.95 1.34-.5.05-.97.23-3.27-.68-2.77-1.09-4.52-3.92-4.66-4.1-.13-.18-1.11-1.48-1.11-2.82 0-1.34.7-2 .95-2.27.25-.27.54-.34.72-.34h.52c.17 0 .39-.06.61.47.24.55.79 1.89.86 2.03.07.14.11.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.52 1.9 1.05.93 1.93 1.22 2.2 1.36.27.14.43.11.59-.07.16-.18.68-.79.86-1.07.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.66-.17 1.33Z"/></symbol></svg>
+<div class="demo">Demonstração preparada pela <b>MARCHIEZ</b> para o Atelier &amp; Boutique Azy · conceito, ainda não publicado oficialmente</div>
+<header><div class="w">
+ <a class="wm" href="#top"><b>Atelier Azy</b><small>A marca que marca</small></a>
+ <nav><a href="#servicos">Serviços</a><a href="#como">Como funciona</a><a href="#faq">Perguntas</a></nav>
+ <a class="btn hb" href="#pedido">Pedir orçamento</a>
+</div></header>
+<main id="top">
+<div class="hero"><div class="w">
+ <div>
+  <span class="ey">Atelier &amp; Boutique · Luanda</span>
+  <h1 style="margin-top:18px">Feito à sua <em>medida.</em></h1>
+  <p class="l">Roupa costurada sob medida, consertos e uma boutique com peças prontas a levar. Diga-nos o que precisa e marcamos a prova.</p>
+  <div class="cta">
+   <a class="btn" href="#pedido"><svg><use href="#wa"/></svg>Pedir orçamento</a>
+   <a class="btn gh" href="#servicos">Ver serviços</a>
+  </div>
+ </div>
+ <div class="frame"><img src="i/cartaz.jpg" alt="Cartaz do Atelier &amp; Boutique Azy"><div class="tape">Sob medida · Consertos · Boutique</div></div>
+</div></div>
+
+<section id="servicos"><div class="w">
+ <div class="hd rv"><div><span class="ey">Serviços</span><h2>Três maneiras de <em>vestir bem</em></h2></div><p>Do vestido para a ocasião especial ao ajuste da peça que já tem.</p></div>
+ <div class="sv rv">
+  <div><b>01</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3 4 6l2 3 2-1v13h8V8l2 1 2-3-4-3h-2a2 2 0 0 1-4 0Z"/></svg><h3>Sob medida</h3><p>Roupa costurada para o seu corpo, do tecido ao último ponto.</p></div>
+  <div><b>02</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg><h3>Consertos</h3><p>Bainhas, apertos, fechos e ajustes para a peça voltar a servir.</p></div>
+  <div><b>03</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 13H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><h3>Boutique</h3><p>Roupa pronta à venda. Peças e preços <span class="tbc">a confirmar</span>.</p></div>
+ </div>
+</div></section>
+
+<section id="como" class="dark"><div class="w">
+ <div class="hd rv"><div><span class="ey">Como funciona</span><h2>Da ideia à <em>prova</em></h2></div><p>Quatro passos, com o WhatsApp sempre à mão.</p></div>
+ <div class="pc rv">
+  <div><h3>Conte-nos</h3><p>A peça, a ocasião e a data.</p></div>
+  <div><h3>Medidas</h3><p>Marcamos a visita ao atelier.</p></div>
+  <div><h3>Prova</h3><p>Ajustamos até ficar perfeito.</p></div>
+  <div><h3>Entrega</h3><p>A peça pronta, à sua medida.</p></div>
+ </div>
+</div></section>
+
+<section id="pedido"><div class="w fm">
+ <div class="sd rv">
+  <span class="ey">Pedir orçamento</span>
+  <h2>Diga-nos o que <em>precisa</em></h2>
+  <p>Escolha as opções e a mensagem fica pronta. Ao carregar no botão, abre-se o WhatsApp do Atelier Azy com tudo escrito.</p>
+  <ul>
+   <li><b>WhatsApp</b>926 718 825</li>
+   <li><b>Horário</b>Segunda a sexta, das 8h às 18h</li>
+   <li><b>Morada</b><span class="tbc">a confirmar</span></li>
+  </ul>
+  <div class="so"><span>Instagram · Atelier e Boutique Azy</span><span>Facebook</span><span>TikTok</span></div>
+ </div>
+ <form class="box rv" onsubmit="return false">
+  <div class="f"><span>O que procura?</span><div class="ch" data-k="srv"></div></div>
+  <div class="f"><span>Para quando?</span><input id="data" placeholder="Ex.: casamento a 20 de Dezembro" autocomplete="off"></div>
+  <div class="f"><span>Nome</span><input id="nome" placeholder="O seu nome" autocomplete="off"></div>
+  <div class="pv" id="pv"></div>
+  <a class="btn" id="go" href="#" target="_blank" rel="noopener" style="width:100%;justify-content:center"><svg><use href="#wa"/></svg>Enviar pelo WhatsApp</a>
+ </form>
+</div></section>
+
+<section id="faq" style="padding-top:10px"><div class="w" style="max-width:860px">
+ <div class="hd rv"><div><span class="ey">Antes de pedir</span><h2>Perguntas</h2></div></div>
+ <div class="rv">
+  <details open><summary>Quanto custa uma peça sob medida?</summary><p>Depende do modelo e do tecido. Preços <span class="tbc">a confirmar</span>; peça o seu orçamento pelo WhatsApp.</p></details>
+  <details><summary>Qual é o horário?</summary><p>De segunda a sexta-feira, das 8h às 18h.</p></details>
+  <details><summary>Fazem consertos de roupa que não foi feita aí?</summary><p>Sim, o atelier faz consertos. Prazos <span class="tbc">a confirmar</span> conforme a peça.</p></details>
+  <details><summary>Quanto tempo demora uma peça?</summary><p>Prazos <span class="tbc">a confirmar</span>. Diga-nos a data de que precisa e confirmamos.</p></details>
+ </div>
+</div></section>
+</main>
+<footer><div class="w">
+ <div class="big">Atelier <em>Azy</em></div>
+ <div class="row"><span>Atelier &amp; Boutique Azy · WhatsApp 926 718 825 · Seg. a sex., 8h–18h</span><span>Conceito de website por MARCHIEZ · marchiez.com</span></div>
+</div></footer>
+<a class="fab" href="https://wa.me/244926718825" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+<script>
+const O=["Peça sob medida","Vestido para ocasião","Conserto","Comprar na boutique"];let sel="Peça sob medida";
+const ch=document.querySelector('.ch');ch.innerHTML=O.map(v=>`<button type="button" aria-pressed="${v===sel}">${v}</button>`).join('');
+ch.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel=b.textContent;ch.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));upd()});
+const g=()=>{const h=new Date().getHours();return h<12?'Bom dia':h<19?'Boa tarde':'Boa noite'};
+function upd(){const d=document.getElementById('data').value.trim(),n=document.getElementById('nome').value.trim();
+ const t=`${g()}, Atelier Azy!${n?' Sou '+n+'.':''}\nGostava de um orçamento.\n\n• Pedido: ${sel}\n• Para quando: ${d||'a combinar'}\n\nQuando posso passar para as medidas?`;
+ document.getElementById('pv').textContent=t;document.getElementById('go').href='https://wa.me/244926718825?text='+encodeURIComponent(t)}
+['data','nome'].forEach(i=>document.getElementById(i).addEventListener('input',upd));upd();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+</script>
+</body>
+</html>
